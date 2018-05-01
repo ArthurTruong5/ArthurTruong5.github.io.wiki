@@ -18,9 +18,8 @@ About Me
 Future projects
 Contact forms
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/kYAiP1G"><a href="//imgur.com/kYAiP1G"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![random](https://imgur.com/a/kYAiP1G)
 https://imgur.com/a/kYAiP1G
-
 https://imgur.com/a/zg5T78H
 
 ## Layout Design
